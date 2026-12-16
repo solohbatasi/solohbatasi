@@ -23,7 +23,7 @@
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=solohbatasi&amp;theme=github_dark"
+    src="./profile-summary-card-output/github_dark/3-stats.svg"
     width="49%"
     alt="GitHub Stats"
   />
@@ -36,7 +36,7 @@
 
 <p align="center">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=solohbatasi&amp;theme=github_dark"
+    src="./profile-summary-card-output/github_dark/0-profile-details.svg"
     width="98%"
     alt="Contribution Summary"
   />
